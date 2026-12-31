@@ -1,5 +1,6 @@
 var NCM_API = 'https://ncm.squid.wtf/api';
 var QUALITIES = [
+  { name: 'Hi-Res (24-bit)', br: 1999000 },
   { name: 'Lossless', br: 999000 },
   { name: '320 kbps', br: 320000 },
   { name: '192 kbps', br: 192000 },
@@ -114,10 +115,11 @@ function findSong(track) {
 
 function qualityStart(value) {
   var setting = text(value).toLowerCase();
-  if (setting.indexOf('128') >= 0) return 3;
-  if (setting.indexOf('192') >= 0) return 2;
-  if (setting.indexOf('320') >= 0) return 1;
-  return 0;
+  if (setting.indexOf('hi-res') >= 0 || setting.indexOf('24-bit') >= 0) return 0;
+  if (setting.indexOf('lossless') >= 0) return 1;
+  if (setting.indexOf('320') >= 0) return 2;
+  if (setting.indexOf('192') >= 0) return 3;
+  return 4;
 }
 
 function resolveMedia(track, qualitySetting) {
