@@ -15,7 +15,7 @@ and serves the returned audio directly from NetEase's `music.126.net` CDN.
 
 For package installation, download the ZIP with `manifest.json` at its root:
 
-[NCM Stream 1.1.0 package](https://github.com/ewieeth-bot/revera-ncm-extension/releases/download/v1.1.0/ncm-stream-v1.1.0.zip)
+[NCM Stream 1.1.1 package](https://github.com/ewieeth-bot/revera-ncm-extension/releases/download/v1.1.1/ncm-stream-v1.1.1.zip)
 
 Alternatively, add this manifest URL to Revera's extension manager:
 

@@ -1,8 +1,8 @@
 {
   "id": "com.ewieeth.revera.ncm",
   "name": "NCM Stream",
-  "version": "1.1.0",
-  "versionCode": 10100,
+  "version": "1.1.1",
+  "versionCode": 10101,
   "apiVersion": 1,
   "author": "ewieeth-bot",
   "description": "Stream and download matching tracks from NetEase Cloud Music.",
@@ -22,6 +22,10 @@
     {
       "name": "download.source",
       "why": "Provides downloadable NetEase Cloud Music tracks"
+    },
+    {
+      "name": "settings.page",
+      "why": "Displays streaming and download quality settings"
     },
     {
       "name": "network",
